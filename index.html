@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crépuscule — Un jeu de survie</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div id="vitals">
+      <div class="vital">
+        <span class="vital-label">PV</span>
+        <div class="bar"><div id="bar-health" class="fill health"></div></div>
+        <span id="val-health" class="vital-value">100</span>
+      </div>
+      <div class="vital">
+        <span class="vital-label">Faim</span>
+        <div class="bar"><div id="bar-hunger" class="fill hunger"></div></div>
+        <span id="val-hunger" class="vital-value">100</span>
+      </div>
+      <div class="vital">
+        <span class="vital-label">Sanity</span>
+        <div class="bar"><div id="bar-sanity" class="fill sanity"></div></div>
+        <span id="val-sanity" class="vital-value">100</span>
+      </div>
+    </div>
+    <div id="clock-box">
+      <div id="clock">Jour 1 / 7 — ☀ Jour</div>
+      <div class="phase-track"><div id="phase-bar"></div></div>
+    </div>
+    <button id="mute-button" title="Son (M)">🔊</button>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+
+  <div id="inventory"></div>
+
+  <div id="craft-panel">
+    <div class="panel-title">Forge</div>
+    <div id="craft-buttons"></div>
+  </div>
+
+  <div id="overlay">
+    <div id="overlay-card">
+      <h1 id="overlay-title">CRÉPUSCULE</h1>
+      <div id="overlay-text"></div>
+      <button id="overlay-button">Commencer</button>
+    </div>
+  </div>
+
+  <script src="engine.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
